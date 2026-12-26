@@ -1,9 +1,9 @@
 cask "prism-desktop" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.1.0-rc.50"
-  sha256 arm:   "043bc57959f5bc5c2844a01224519eb8f7f14583ed2647d4c069d742a0df631e",
-         intel: "559ba493f56aae679f72bd67ed06f8ccb94c5be55e8aeef69cec0055fc1c26d4"
+  version "0.1.0-rc.51"
+  sha256 arm:   "d6d52bef829209df225de7209a478428149e0f65daf5cd4a8c14d452e796d5ef",
+         intel: "c64b0932de34a23d111e6890a4bb9f66abef38a3f77279582fa6edac4ba4baac"
 
   url "https://github.com/deLiseLINO/prism/releases/download/v#{version}/Prism-#{version}-#{arch}.dmg"
   name "Prism"
