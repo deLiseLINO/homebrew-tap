@@ -1,27 +1,27 @@
 class Prism < Formula
   desc "Prism CLI and daemon"
   homepage "https://github.com/deLiseLINO/prism"
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     on_arm do
       url "https://github.com/deLiseLINO/prism/releases/download/v#{version}/prism_#{version}_darwin_arm64.tar.gz"
-      sha256 "0321ced9f5bc1bf8933f185a0f5ee7bbf5fc1dfeceff403d26b90399a31fb83c"
+      sha256 "eb3ab6514c9c01c2e7a45a84279738ed17f93e9c73a44b9ae50accc9bbf9edac"
     end
     on_intel do
       url "https://github.com/deLiseLINO/prism/releases/download/v#{version}/prism_#{version}_darwin_amd64.tar.gz"
-      sha256 "d77a6fe4caea8ecdafe3d682ed4d12a04fe4268c4d129f3f46f5b4da05122507"
+      sha256 "cc1e45d47ddcde2089c8ffef29e4a3028c19e9a35f637e975672fbdc02c29c72"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/deLiseLINO/prism/releases/download/v#{version}/prism_#{version}_linux_arm64.tar.gz"
-      sha256 "a914ce5e8b18791375dacd023e2bb2e17ca02910097015ebe6c6ed5f5714715a"
+      sha256 "e11324555031933820b02ace6096cb558bef8109099f9b23d64ca28add4a02b4"
     end
     on_intel do
       url "https://github.com/deLiseLINO/prism/releases/download/v#{version}/prism_#{version}_linux_amd64.tar.gz"
-      sha256 "6ea3e84314eca9eec62ed5d20412259da07cb784c63bdf5feca515a61cbb00a0"
+      sha256 "daf45feb93a36ad2e0e9041626245649101064a0ac7218151064d5c031618776"
     end
   end
 
